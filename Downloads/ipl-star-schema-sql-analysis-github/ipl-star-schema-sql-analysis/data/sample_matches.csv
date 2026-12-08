@@ -1,7 +1,0 @@
-match_id,season,date,venue,city,team1,team2,toss_winner,toss_decision,winner,result,dl_applied,win_by_runs,win_by_wickets,player_of_match
-1,2024,2024-03-22,M Chinnaswamy Stadium,Bengaluru,RCB,CSK,RCB,field,RCB,wickets,0,0,6,Player A
-2,2024,2024-03-23,IS Bindra Stadium,Mohali,PBKS,DC,DC,field,PBKS,runs,0,4,0,Player B
-3,2024,2024-03-24,Eden Gardens,Kolkata,KKR,SRH,SRH,field,KKR,runs,0,25,0,Player C
-4,2023,2023-04-01,Narendra Modi Stadium,Ahmedabad,GT,CSK,GT,field,GT,wickets,0,0,5,Player D
-5,2023,2023-04-02,Barsapara Stadium,Guwahati,RR,PBKS,PBKS,field,PBKS,runs,0,5,0,Player E
-6,2023,2023-04-03,MA Chidambaram Stadium,Chennai,CSK,LSG,LSG,field,CSK,runs,0,12,0,Player F
